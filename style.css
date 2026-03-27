@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #0B1B2B;
+  color: #F6F3EE;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+
+/* LOGO */
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 32px;
+  color: #C6A15A;
+}
+
+.logo span {
+  font-size: 18px;
+  display: block;
+  letter-spacing: 2px;
+}
+
+/* TAGLINE */
+.tagline {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+/* HERO IMAGE */
+.hero img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* BUTTON */
+button {
+  background: #C6A15A;
+  color: #0B1B2B;
+  border: none;
+  padding: 14px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 16px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #b8954f;
+}
+
+/* COLLECTION */
+.collection {
+  margin-top: 20px;
+}
+
+.collection img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* HEADINGS */
+h2 {
+  margin-top: 25px;
+  font-family: 'Playfair Display', serif;
+}
+
+/* TRUST */
+.trust {
+  background: #1F1F1F;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+.collection {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.collection div {
+  flex: 1;
+}
+.footer {
+  margin-top: 40px;
+  padding: 20px;
+  background: #1F1F1F;
+  text-align: center;
+  color: #F6F3EE;
+  border-top: 1px solid #C6A15A;
+}
+
+.footer h2 {
+  font-family: 'Playfair Display', serif;
+  color: #C6A15A;
+}
+
+.footer p {
+  font-size: 13px;
+  margin: 5px 0;
+}
+
+.footer .tagline {
+  font-style: italic;
+}
+
+.footer .copyright {
+  margin-top: 10px;
+  font-size: 12px;
+  opacity: 0.7;
+}
